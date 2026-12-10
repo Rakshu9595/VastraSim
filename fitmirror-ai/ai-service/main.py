@@ -1,18 +1,4 @@
 
-"""
-FitMirror AI - FastAPI Application
-
-Main entry point for the virtual try-on AI service.
-
-Responsibilities:
-1. Initialize FastAPI.
-2. Register API routes.
-3. Configure CORS.
-4. Initialize the AI model.
-5. Provide health and readiness endpoints.
-6. Handle application startup and shutdown.
-"""
-
 import asyncio
 import logging
 import os
