@@ -7,8 +7,7 @@ import torch
 logger = logging.getLogger(__name__)
 
 
-# --------------------------------------------------
-# CONFIGURATION
+### CONFIGURATION
 # --------------------------------------------------
 
 # Supported values: auto, cuda, cpu
