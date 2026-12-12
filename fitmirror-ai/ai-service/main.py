@@ -17,9 +17,7 @@ from model.loader import (
     get_model_status,
 )
 
-
-# --------------------------------------------------
-# ENVIRONMENT CONFIGURATION
+### ENVIRONMENT CONFIGURATION
 # --------------------------------------------------
 
 load_dotenv()
@@ -46,9 +44,8 @@ FRONTEND_ORIGINS = [
 ]
 
 
-# --------------------------------------------------
-# LOGGING CONFIGURATION
-# --------------------------------------------------
+### LOGGING CONFIGURATION
+
 
 logging.basicConfig(
     level=os.getenv("LOG_LEVEL", "INFO").upper(),
